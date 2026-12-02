@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>泌尿科女医生_医疗健康科普视频_专业医生访谈全集</title>
+<meta name="description" content="康泌视频官方网站，专注泌尿科女医生健康科普内容的视频品牌平台，提供原创正版高清医学科普视频、医生访谈与企业健康服务。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d3b4f'/%3E%3Cpath d='M32 14c6 8 10 12 10 19a10 10 0 0 1-20 0c0-7 4-11 10-19z' fill='%2336c2b0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d2430;
+  --deep:#0d3b4f;
+  --teal:#1f8f8a;
+  --mint:#36c2b0;
+  --sand:#f4f8f8;
+  --line:#d8e6e6;
+  --muted:#5b7178;
+  --amber:#e9a13b;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,59,79,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--sand);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.3px}
+h2{font-size:clamp(22px,3vw,30px)}
+h3{font-size:clamp(17px,2vw,20px)}
+p{color:#2c4650}
+.muted{color:var(--muted)}
+.keyword{color:var(--teal);font-weight:700}
+
+/* 吸顶区 */
+.sticky-top{position:sticky;top:0;z-index:80}
+.notice{
+  background:linear-gradient(90deg,var(--deep),#155066 60%,var(--teal));
+  color:#e8f7f5;font-size:13.5px;
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;overflow:hidden;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.notice .tag{
+  background:var(--amber);color:#3a2400;font-weight:800;
+  border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap;
+}
+.notice b{color:#fff;font-weight:700}
+.notice .live{color:#b8f0e8}
+
+header.site{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 4px 18px rgba(13,59,79,.05);
+}
+.nav{display:flex;align-items:center;gap:26px;padding:12px 0;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand .logo{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(140deg,var(--deep),var(--teal));
+  display:grid;place-items:center;flex-shrink:0;
+}
+.brand .logo svg{width:24px;height:24px}
+.brand-name{font-size:19px;font-weight:900;letter-spacing:1px;line-height:1.1}
+.brand-name span{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:2px}
+.menu{display:flex;gap:4px;margin-left:6px;flex:1}
+.menu a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;font-weight:600;
+  color:#33525c;transition:.2s;white-space:nowrap;
+}
+.menu a:hover{background:#e7f4f3;color:var(--deep)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:7px;background:#eef5f5;
+  border:1px solid transparent;border-radius:999px;padding:7px 13px;transition:.2s;
+}
+.search:focus-within{border-color:var(--mint);background:#fff;box-shadow:0 0 0 4px rgba(54,194,176,.14)}
+.search input{border:none;background:none;outline:none;width:150px;font-size:14px;color:var(--ink)}
+.search input::placeholder{color:#8aa2a8}
+.search svg{width:16px;height:16px;flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;justify-content:center;
+  border-radius:999px;padding:9px 18px;font-weight:700;font-size:14.5px;transition:.22s;
+}
+.btn-primary{background:var(--deep);color:#fff;box-shadow:0 6px 16px rgba(13,59,79,.24)}
+.btn-primary:hover{background:var(--teal);transform:translateY(-1px)}
+.btn-ghost{border:1.5px solid var(--deep);color:var(--deep)}
+.btn-ghost:hover{background:var(--deep);color:#fff}
+.btn-mint{background:var(--mint);color:#04322d}
+.btn-mint:hover{filter:brightness(1.06)}
+.burger{display:none;width:40px;height:40px;border-radius:10px;background:#eef5f5;place-items:center}
+.burger svg{width:22px;height:22px}
+.search-feedback{
+  font-size:13px;background:#fff7e6;border:1px solid #f2d9a8;color:#7a5510;
+  border-radius:10px;padding:7px 12px;margin-top:8px;display:none;
+}
+
+/* 首屏 */
+.hero{padding:44px 0 30px;background:radial-gradient(1200px 420px at 78% -10%,#d9f3ef 0%,transparent 62%),var(--sand)}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center;minmax(0,1fr)}
+.hero h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:.5px;margin-bottom:8px}
+.hero h1 em{font-style:normal;color:var(--teal);position:relative}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#e2f5f1;color:#0a6b60;
+  font-size:13px;font-weight:800;border-radius:999px;padding:5px 14px;margin-bottom:16px;letter-spacing:1px;
+}
+.hero .lead{font-size:16.5px;color:#2c4650;margin:14px 0 18px;max-width:540px}
+.hero .intro{font-size:14.5px;color:var(--muted);line-height:1.9;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;max-width:560px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:25px;color:var(--deep);font-weight:900;letter-spacing:.5px}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;border-radius:22px;box-shadow:0 24px 50px rgba(13,59,79,.22)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:14px;
+  padding:11px 16px;box-shadow:0 14px 30px rgba(13,59,79,.18);
+  display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--deep);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(54,194,176,.22)}
+
+/* 通用 section */
+section.block{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .kicker{font-size:12.5px;font-weight:800;color:var(--teal);letter-spacing:3px;text-transform:uppercase;display:block;margin-bottom:7px}
+.sec-head p{max-width:620px;font-size:14.5px;color:var(--muted);margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag-pill{
+  background:#fff;border:1px solid var(--line);color:#37555e;border-radius:999px;
+  padding:4px 12px;font-size:13px;font-weight:600;transition:.18s;
+}
+.tag-pill:hover,.tag-pill.active{background:var(--deep);color:#fff;border-color:var(--deep)}
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+
+/* 焦点内容 4:6 布局 */
+.spotlight{display:grid;grid-template-columns:6fr 4fr;gap:26px;minmax(0,1fr)}
+.feature-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,59,79,.16)}
+.feature-card .cover{position:relative;aspect-ratio:16/9;background:#0d3b4f}
+.feature-card .cover svg{width:100%;height:100%}
+.play-badge{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:.2s;
+}
+.feature-card:hover .play-badge{background:var(--mint);transform:translate(-50%,-50%) scale(1.08)}
+.play-badge svg{width:24px;height:24px;margin-left:3px}
+.feature-body{padding:22px 24px 24px}
+.feature-body h3{margin-bottom:8px;font-size:21px}
+.feature-body p{font-size:14.5px;color:var(--muted)}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:12.8px;color:var(--muted);margin-top:14px}
+.chip{background:#e8f5f3;color:#0a6b60;border-radius:6px;padding:2px 9px;font-size:12px;font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.act{
+  display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;
+  border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:#37555e;background:#fff;transition:.18s;
+}
+.act:hover{border-color:var(--mint);color:var(--teal)}
+.act.on{background:#e8f5f3;border-color:var(--mint);color:#0a6b60}
+
+/* 推荐文字列表 */
+.rec-list{display:flex;flex-direction:column;gap:14px}
+.rec-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  display:grid;grid-template-columns:44px 1fr;gap:14px;transition:.2s;box-shadow:0 4px 14px rgba(13,59,79,.05);
+}
+.rec-item:hover{transform:translateX(4px);border-color:var(--mint)}
+.rec-item .num{
+  width:44px;height:44px;border-radius:12px;background:linear-gradient(150deg,var(--deep),var(--teal));
+  color:#fff;font-weight:900;display:grid;place-items:center;font-size:17px;
+}
+.rec-item h3{font-size:16px;margin-bottom:5px}
+.rec-item p{font-size:13.4px;color:var(--muted);line-height:1.65}
+.rec-item .meta-row{margin-top:9px;font-size:12px}
+
+/* 视频条目 */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vcard{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.24s;
+}
+.vcard:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(13,59,79,.15)}
+.vcard .cover{aspect-ratio:16/9;background:#0e3b4c;position:relative}
+.vcard .cover svg{width:100%;height:100%}
+.vcard .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.vcard h3{font-size:17px}
+.vcard p{font-size:13.6px;color:var(--muted);flex:1}
+.vcard .meta-row{margin-top:6px}
+.dur{
+  position:absolute;right:10px;bottom:10px;background:rgba(6,30,38,.82);color:#eaf7f5;
+  font-size:11.5px;padding:1px 7px;border-radius:5px;font-weight:600;
+}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  box-shadow:0 6px 20px rgba(13,59,79,.06);display:flex;flex-direction:column;gap:10px;
+  border-top:4px solid var(--mint);transition:.24s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,59,79,.14)}
+.topic h3{font-size:18px}
+.topic .state{font-size:12px;font-weight:800;color:#0a6b60;background:#e2f5f1;border-radius:999px;padding:2px 10px;align-self:flex-start}
+.topic p{font-size:13.6px;color:var(--muted)}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:4px}
+.topic li{font-size:13.5px;color:#2c4650;padding-left:16px;position:relative}
+.topic li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--mint)}
+.topic .more{margin-top:auto;font-size:13px;font-weight:800;color:var(--teal)}
+
+/* 关键词解析 */
+.analysis{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px 38px;box-shadow:var(--shadow)}
+.analysis h2{margin-bottom:18px}
+.analysis h3{margin:24px 0 10px;color:var(--deep);padding-left:14px;position:relative}
+.analysis h3::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:5px;border-radius:3px;background:var(--mint)}
+.analysis p{font-size:14.6px;margin-bottom:12px;color:#33505a}
+.analysis .note{background:#f1f9f8;border-left:4px solid var(--mint);border-radius:0 12px 12px 0;padding:14px 18px;font-size:13.8px;color:#2c4650;margin-top:8px}
+
+/* 作者矩阵 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:grid;grid-template-columns:64px 1fr;gap:16px;box-shadow:0 6px 20px rgba(13,59,79,.06);transition:.22s;
+}
+.author:hover{border-color:var(--mint);box-shadow:0 14px 32px rgba(13,59,79,.13);transform:translateY(-3px)}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:23px;color:#fff;letter-spacing:1px;flex-shrink:0}
+.author .name{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.author .name b{font-size:17px}
+.author .role{font-size:12px;font-weight:700;color:#0a6b60;background:#e2f5f1;border-radius:6px;padding:1px 8px}
+.author p{font-size:13.4px;color:var(--muted);margin-top:7px}
+.author .stats-mini{display:flex;gap:16px;margin-top:10px;font-size:12.6px;color:#37555e;font-weight:600}
+.author .stats-mini b{color:var(--deep)}
+.author .link{margin-top:10px;display:inline-block;font-size:12.8px;font-weight:800;color:var(--teal)}
+
+/* 数据榜单 */
+.rank-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.rank h3{font-size:17px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.rank h3 span{width:8px;height:20px;border-radius:4px;background:var(--amber);display:inline-block}
+.rank ol{list-style:none;display:flex;flex-direction:column;gap:11px}
+.rank li{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;font-size:13.6px}
+.rank li i{font-style:normal;font-weight:900;color:#9bb2b6;font-size:13px}
+.rank li:nth-child(-n+3) i{color:var(--amber)}
+.rank li b{font-weight:700;color:#223f49;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank li em{font-style:normal;font-size:12px;color:var(--muted);font-weight:600}
+
+/* 评价 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 4px 14px rgba(13,59,79,.05);display:flex;flex-direction:column;gap:9px}
+.cmt .who{display:flex;align-items:center;gap:10px}
+.cmt .who .mini{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+.cmt .who b{font-size:14px}
+.cmt .who span{font-size:11.8px;color:var(--muted);display:block}
+.cmt p{font-size:13.6px;color:#33505a}
+.cmt .stars{color:var(--amber);font-size:13px;letter-spacing:1px}
+.cmt-note{font-size:13px;color:var(--muted);margin-top:6px}
+
+/* 动态 */
+.timeline{display:flex;flex-direction:column;gap:0;border-left:2px dashed #bfdada;margin-left:8px;padding-left:26px}
+.tl{position:relative;padding:0 0 24px 4px}
+.tl::before{content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--mint)}
+.tl time{font-size:12.5px;font-weight:800;color:var(--teal);letter-spacing:.5px}
+.tl h3{font-size:16px;margin:3px 0 4px}
+.tl p{font-size:13.5px;color:var(--muted)}
+
+/* 合作 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 16px;text-align:center;
+  font-weight:800;color:#37555e;font-size:14px;box-shadow:0 4px 14px rgba(13,59,79,.04);transition:.2s;
+}
+.partner:hover{border-color:var(--mint);color:var(--deep);transform:translateY(-2px)}
+.partner small{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:3px}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;box-shadow:0 3px 12px rgba(13,59,79,.04);overflow:hidden}
+details[open]{border-color:var(--mint)}
+summary{
+  list-style:none;cursor:pointer;padding:15px 26px 15px 0;font-weight:700;font-size:14.6px;color:var(--deep);position:relative;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:12px;font-size:20px;font-weight:400;color:var(--teal);transition:.2s}
+details[open] summary::after{content:"−"}
+details p{font-size:13.6px;color:var(--muted);padding-bottom:16px;line-height:1.75}
+
+/* 投稿 */
+.submit-band{
+  background:linear-gradient(120deg,var(--deep),#155f6b 70%,var(--teal));
+  border-radius:22px;padding:36px 40px;color:#eaf7f5;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  box-shadow:0 20px 44px rgba(13,59,79,.24);
+}
+.submit-band h2{color:#fff;font-size:24px}
+.submit-band p{color:#c4e6e2;font-size:14px;max-width:520px;margin-top:6px}
+
+/* 页脚 */
+footer{background:#0a2630;color:#b9d4d5;padding:48px 0 26px;margin-top:18px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+.foot-brand b{color:#fff;font-size:18px;letter-spacing:1px;display:block;margin-bottom:10px}
+.foot-brand p{color:#8fb0b2;font-size:13.2px;line-height:1.8;max-width:300px}
+footer h4{color:#fff;font-size:14px;margin-bottom:12px;letter-spacing:1px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer ul a{font-size:13.2px;color:#9dbdbe;transition:.18s}
+footer ul a:hover{color:var(--mint)}
+.foot-bottom{
+  border-top:1px solid #16404b;margin-top:34px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.4px;color:#7ea0a3;
+}
+
+/* Toast & 回到顶部 */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:10px 20px;border-radius:999px;font-size:13.5px;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.26s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--deep);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(13,59,79,.34);
+  opacity:0;pointer-events:none;transition:.26s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--teal)}
+#toTop svg{width:20px;height:20px}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,28,36,.56);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:20px;z-index:150;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,100%);padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.modal label{display:block;font-size:13px;font-weight:700;margin:12px 0 6px;color:#33505a}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;outline:none;background:#fbfdfd;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--mint);box-shadow:0 0 0 4px rgba(54,194,176,.13)}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.modal .close{float:right;width:32px;height:32px;border-radius:50%;background:#eef5f5;display:grid;place-items:center;font-size:18px;color:#5b7178}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.share-row button{border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-size:13px;font-weight:700;color:#33505a}
+.share-row button:hover{border-color:var(--mint);color:var(--teal)}
+.author-modal-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .spotlight{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
+  .topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid{grid-template-columns:1fr}
+  .rank-wrap{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .faq{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;padding:10px 18px 18px;gap:2px;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(13,59,79,.12);
+  }
+  .menu.open{display:flex}
+  .burger{display:grid}
+  .search input{width:110px}
+  .nav{position:relative;flex-wrap:wrap}
+  .nav-tools{flex:1;justify-content:flex-end}
+  .notice{font-size:12.5px}
+}
+@media (max-width:560px){
+  .topics{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:last-child{grid-column:span 2}
+  .analysis{padding:24px 20px}
+  .submit-band{padding:26px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .author{grid-template-columns:52px 1fr;padding:18px}
+  .hero-badge{left:8px}
+  .search{display:none}
+  .hero{padding-top:28px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span><b>新增上架</b>《泌尿科女医生·诊疗室实录》第 18—24 集，全 4K 高清正版</span>
+      <span class="live">· 12 月 1 日 更新 7 条</span>
+      <span class="live">· 医生访谈企划「她说」开放报名</span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="康泌视频 官网首页">
+        <span class="logo">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5c2.6 3.4 4.4 5.2 4.4 8.2a4.4 4.4 0 0 1-8.8 0c0-3 1.8-4.8 4.4-8.2z" fill="#fff"/><path d="M12 14.6v5.2M9.8 17.4h4.4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">康泌视频<span>KANGMI VIDEO</span></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="主导航">
+        <a href="#featured">精选内容</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#analysis">科普解析</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.4" stroke="#5b7178" stroke-width="1.8"/><path d="M16 16l4 4" stroke="#5b7178" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索视频、医生、专题" aria-label="站内搜索">
+        </div>
+        <button class="btn btn-primary" id="submitBtn">投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#0d3b4f" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-feedback" id="searchFeedback"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">泌尿健康 · 女性医学科普官方频道</span>
+        <h1>泌尿科女医生</h1>
+        <p class="lead">康泌视频官方网站，以专业医生视角拆解<em class="keyword">泌尿科女医生</em>诊疗现场与健康知识，为家庭用户提供值得信赖的原创高清科普内容。</p>
+        <p class="intro">作为深耕泌尿健康垂直领域的视频内容平台，我们坚持正版、专业、原创的内容标准，联合三甲医院女性医师团队持续运营，让每一次观看都成为一次安心、真实、温暖的陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看全集</a>
+          <a class="btn btn-ghost" href="#authors">认识医生团队</a>
+          <a class="btn btn-mint" href="#topics">查看专题企划</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1286">0</b><span>原创高清视频</span></div>
+          <div class="stat"><b data-count="42">0</b><span>签约女性医师</span></div>
+          <div class="stat"><b data-count="560">0</b><span>万家庭用户陪伴</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <svg viewBox="0 0 640 460" role="img" aria-label="泌尿科女医生诊疗室访谈场景主视觉插画">
+          <defs>
+            <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0d3b4f"/><stop offset="1" stop-color="#1f8f8a"/>
+            </linearGradient>
+            <linearGradient id="heroScreen" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d8f3ee"/><stop offset="1" stop-color="#9adfd4"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="460" rx="24" fill="url(#heroBg)"/>
+          <circle cx="530" cy="86" r="70" fill="#36c2b0" opacity=".22"/>
+          <circle cx="96" cy="386" r="86" fill="#e9a13b" opacity=".16"/>
+          <!-- 屏幕 -->
+          <rect x="330" y="86" width="250" height="150" rx="14" fill="url(#heroScreen)"/>
+          <path d="M356 208l30-38 26 28 22-26 34 36z" fill="#0d3b4f" opacity=".18"/>
+          <circle cx="390" cy="126" r="14" fill="#fff" opacity=".75"/>
+          <rect x="352" y="196" width="120" height="9" rx="4" fill="#0d3b4f" opacity=".28"/>
+          <rect x="352" y="212" width="80" height="8" rx="4" fill="#0d3b4f" opacity=".18"/>
+          <!-- 播放按钮 -->
+          <circle cx="455" cy="161" r="26" fill="#fff" opacity=".92"/>
+          <path d="M448 149l20 12-20 12z" fill="#1f8f8a"/>
+          <!-- 医生人物 -->
+          <ellipse cx="212" cy="428" rx="128" ry="20" fill="#04222b" opacity=".28"/>
+          <path d="M138 424c0-84 34-132 74-132s74 48 74 132z" fill="#f2fbf9"/>
+          <path d="M212 292c-14 26-22 78-22 132h-44c0-72 20-110 66-132z" fill="#cdeee8"/>
+          <circle cx="212" cy="248" r="52" fill="#ffd9c2"/>
+          <path d="M160 240c0-34 24-56 52-56s52 22 52 56c0 8-4 12-8 12-4-22-18-32-44-32s-40 10-44 32c-4 0-8-4-8-12z" fill="#20343c"/>
+          <rect x="196" y="300" width="32" height="56" rx="10" fill="#36c2b0"/>
+          <path d="M206 318h12v18h-12z" fill="#fff" opacity=".8"/>
+          <!-- 听诊器 -->
+          <path d="M170 316c-20 26 6 56 34 40" stroke="#0d3b4f" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="206" cy="364" r="9" fill="#0d3b4f"/>
+          <!-- 数据小卡 -->
+          <rect x="66" y="76" width="168" height="64" rx="14" fill="#fff" opacity=".94"/>
+          <rect x="84" y="94" width="60" height="8" rx="4" fill="#1f8f8a"/>
+          <rect x="84" y="110" width="112" height="8" rx="4" fill="#c9dedd"/>
+          <rect x="84" y="124" width="88" height="7" rx="3.5" fill="#dbe9e8"/>
+          <rect x="452" y="276" width="150" height="52" rx="12" fill="#fff" opacity=".94"/>
+          <rect x="468" y="292" width="46" height="8" rx="4" fill="#e9a13b"/>
+          <rect x="468" y="308" width="106" height="8" rx="4" fill="#c9dedd"/>
+        </svg>
+        <div class="hero-badge"><span class="dot"></span>本周新增 7 集 · 官方正版</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section class="block" id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Featured</span>
+          <h2>本期焦点 · 走进泌尿科女医生的一天</h2>
+          <p>以真实诊疗场景为核心，呈现<strong class="keyword">泌尿科女医生</strong>在门诊、手术与科普之间的日常节奏，适合家庭用户系统了解泌尿健康。</p>
+        </div>
+        <a class="btn btn-ghost" href="#videos">更多视频</a>
+      </div>
+
+      <div class="spotlight">
+        <article class="feature-card">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="泌尿科女医生门诊问诊视频封面大图">
+              <defs><linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f4b5e"/><stop offset="1" stop-color="#2fa79c"/></linearGradient></defs>
+              <rect width="640" height="360" fill="url(#f1)"/>
+              <circle cx="520" cy="70" r="90" fill="#fff" opacity=".08"/>
+              <rect x="60" y="70" width="230" height="140" rx="14" fill="#e6f7f4" opacity=".16"/>
+              <rect x="88" y="98" width="150" height="10" rx="5" fill="#9adfd4"/>
+              <rect x="88" y="120" width="110" height="10" rx="5" fill="#9adfd4" opacity=".7"/>
+              <rect x="88" y="142" width="130" height="10" rx="5" fill="#9adfd4" opacity=".45"/>
+              <path d="M330 300c0-88 40-140 84-140s84 52 84 140z" fill="#f3fbf9"/>
+              <circle cx="414" cy="126" r="46" fill="#ffd9c2"/>
+              <path d="M368 120c0-30 22-50 46-50s46 20 46 50c0 7-3 10-7 10-4-20-16-28-39-28s-35 8-39 28c-4 0-7-3-7-10z" fill="#1e333b"/>
+              <rect x="396" y="176" width="36" height="58" rx="12" fill="#36c2b0"/>
+              <path d="M356 214c-16 22 4 46 28 34" stroke="#e9f7f4" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <circle cx="386" cy="252" r="8" fill="#e9f7f4"/>
+              <rect x="480" y="250" width="120" height="10" rx="5" fill="#fff" opacity=".7"/>
+              <rect x="480" y="270" width="80" height="10" rx="5" fill="#fff" opacity=".4"/>
+            </svg>
+            <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z" fill="#0d3b4f"/></svg></span>
+            <span class="dur">42:16</span>
+          </div>
+          <div class="feature-body">
+            <span class="chip">医生访谈</span>
+            <h3>泌尿科女医生的一天：从第一台门诊到深夜病历</h3>
+            <p>跟拍李医生完整工作流：清晨查房、门诊沟通、术前谈话与术后随访。她也谈到了女性医生在泌尿专科中的独特沟通优势，以及如何帮助患者卸下心理负担。</p>
+            <div class="meta-row">
+              <span>作者：李知夏</span><span>播放 128.6 万</span><span>收藏 3.2 万</span><span>2026-11-28</span>
+            </div>
+            <div class="actions">
+              <button class="act js-like" data-count="12860" aria-pressed="false">♥ <span>1.2万</span></button>
+              <button class="act js-fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-copy">⧉ 复制链接</button>
+              <button class="act js-share">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="rec-list">
+          <article class="rec-item">
+            <span class="num">01</span>
+            <div>
+              <h3>女性尿路感染反复发作，门诊最常被问的 8 个问题</h3>
+              <p>把患者最想问却不好意思说的话一次讲清楚，附日常饮水和复诊建议。</p>
+              <div class="meta-row"><span class="chip">知识科普</span><span>周曼</span><span>播放 86.2 万</span></div>
+            </div>
+          </article>
+          <article class="rec-item">
+            <span class="num">02</span>
+            <div>
+              <h3>泌尿科检查为什么需要女性医师陪同？一次完整流程演示</h3>
+              <p>从登记、沟通到检查室布置，展示规范流程如何保护患者尊严与隐私。</p>
+              <div class="meta-row"><span class="chip">行业观察</span><span>顾南</span><span>播放 64.9 万</span></div>
+            </div>
+          </article>
+          <article class="rec-item">
+            <span class="num">03</span>
+            <div>
+              <h3>术后第 7 天：一位患者镜头里的康复记录</h3>
+              <p>真实患者出镜讲述术后感受，医生同步给出居家护理与复查节奏建议。</p>
+              <div class="meta-row"><span class="chip">真实记录</span><span>沈听白</span><span>播放 52.3 万</span></div>
+            </div>
+          </article>
+          <article class="rec-item">
+            <span class="num">04</span>
+            <div>
+              <h3>从护理台到诊室：泌尿科女医生的十年成长线</h3>
+              <p>一个人、一间诊室、十年时间，记录了女性医疗从业者的职业坚持。</p>
+              <div class="meta-row"><span class="chip">人物访谈</span><span>苏禾</span><span>播放 48.1 万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频库 -->
+  <section class="block" id="videos" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Video Library</span>
+          <h2>泌尿科女医生视频库 · 原创高清精品内容</h2>
+          <p>按主题整理的<strong class="keyword">泌尿科女医生</strong>系列内容，全部为平台原创正版，支持高清观看与收藏。</p>
+        </div>
+      </div>
+      <div class="filter-bar tags" id="filterBar">
+        <button class="tag-pill active" data-filter="all">全部</button>
+        <button class="tag-pill" data-filter="科普">科普干货</button>
+        <button class="tag-pill" data-filter="访谈">人物访谈</button>
+        <button class="tag-pill" data-filter="记录">真实记录</button>
+        <button class="tag-pill" data-filter="生活">生活陪伴</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="vcard" data-tags="科普">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="女性泌尿健康日常饮水与排尿习惯科普视频封面">
+              <rect width="640" height="360" fill="#e9f4fb"/>
+              <circle cx="120" cy="90" r="76" fill="#8fcbe8" opacity=".45"/>
+              <rect x="80" y="180" width="70" height="110" rx="16" fill="#2f7fa8" opacity=".8"/>
+              <rect x="98" y="150" width="34" height="40" rx="8" fill="#2f7fa8"/>
+              <rect x="170" y="210" width="70" height="80" rx="16" fill="#63aed0" opacity=".8"/>
+              <rect x="260" y="150" width="70" height="140" rx="16" fill="#1f6b91" opacity=".8"/>
+              <path d="M400 300c0-60 28-96 60-96s60 36 60 96z" fill="#0d3b4f" opacity=".85"/>
+              <circle cx="460" cy="160" r="38" fill="#ffd9c2"/>
+              <path d="M420 152c0-26 18-42 40-42s40 16 40 42" fill="#20343c"/>
+              <rect x="432" y="204" width="30" height="46" rx="10" fill="#36c2b0"/>
+              <rect x="378" y="70" width="190" height="12" rx="6" fill="#9fc6dc"/>
+              <rect x="378" y="94" width="140" height="12" rx="6" fill="#bcd9e8"/>
+            </svg>
+            <span class="dur">18:04</span>
+          </div>
+          <div class="body">
+            <span class="chip">科普干货</span>
+            <h3>每天该喝多少水？泌尿科女医生用一杯水讲明白</h3>
+            <p>结合门诊高频提问，拆解饮水量、排尿频率与尿液颜色之间的关系，给出适合上班族与老年人的差异化建议。</p>
+            <div class="meta-row"><span>作者：周曼</span><span>播放 96.4 万</span><span>点赞 4.1 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="9820" aria-pressed="false">♥ <span>9820</span></button>
+              <button class="act js-fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="访谈">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="泌尿科女医生访谈节目中两位医生对谈封面">
+              <rect width="640" height="360" fill="#122d38"/>
+              <circle cx="490" cy="80" r="120" fill="#1f8f8a" opacity=".24"/>
+              <rect x="60" y="70" width="230" height="150" rx="16" fill="#1d4a5a"/>
+              <circle cx="130" cy="150" r="44" fill="#ffd9c2"/>
+              <path d="M88 146c0-28 20-46 42-46s42 18 42 46" fill="#2b3f47"/>
+              <circle cx="230" cy="168" r="44" fill="#ffd9c2"/>
+              <path d="M188 164c0-28 20-46 42-46s42 18 42 46" fill="#3a4a4e"/>
+              <rect x="330" y="100" width="250" height="10" rx="5" fill="#7fc9c2" opacity=".8"/>
+              <rect x="330" y="126" width="200" height="10" rx="5" fill="#7fc9c2" opacity=".55"/>
+              <rect x="330" y="152" width="230" height="10" rx="5" fill="#7fc9c2" opacity=".4"/>
+              <rect x="330" y="178" width="160" height="10" rx="5" fill="#7fc9c2" opacity=".28"/>
+              <rect x="60" y="250" width="520" height="60" rx="14" fill="#1b4150"/>
+              <rect x="84" y="270" width="100" height="8" rx="4" fill="#e9a13b"/>
+              <rect x="200" y="270" width="220" height="8" rx="4" fill="#4f8b93"/>
+            </svg>
+            <span class="dur">26:40</span>
+          </div>
+          <div class="body">
+            <span class="chip">人物访谈</span>
+            <h3>两位女性泌尿科医生的对谈：如何面对患者的沉默</h3>
+            <p>从沟通技巧到隐私边界，两位医生分享诊疗室里的真实片段，也谈到家属陪同的重要价值。</p>
+            <div class="meta-row"><span>作者：苏禾</span><span>播放 71.8 万</span><span>点赞 3.4 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="7650" aria-pressed="false">♥ <span>7650</span></button>
+              <button class="act js-fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="记录">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="医院走廊清晨查房纪实视频封面插画">
+              <rect width="640" height="360" fill="#f2f6f4"/>
+              <rect x="0" y="240" width="640" height="120" fill="#d9e7e3"/>
+              <rect x="50" y="40" width="120" height="200" rx="8" fill="#ffffff"/>
+              <rect x="70" y="62" width="80" height="16" rx="4" fill="#bcd8d2"/>
+              <rect x="70" y="92" width="60" height="10" rx="4" fill="#d5e6e2"/>
+              <rect x="210" y="20" width="150" height="220" rx="8" fill="#ffffff"/>
+              <rect x="232" y="46" width="106" height="24" rx="6" fill="#1f8f8a" opacity=".8"/>
+              <rect x="232" y="86" width="70" height="10" rx="4" fill="#d5e6e2"/>
+              <rect x="420" y="90" width="70" height="150" rx="14" fill="#0d3b4f"/>
+              <circle cx="455" cy="130" r="18" fill="#ffd9c2"/>
+              <rect x="436" y="156" width="38" height="60" rx="12" fill="#e9f7f4"/>
+              <path d="M0 300h640" stroke="#c4d9d4" stroke-width="3"/>
+              <rect x="510" y="60" width="90" height="180" rx="10" fill="#ffffff"/>
+              <rect x="524" y="80" width="62" height="12" rx="6" fill="#cfe3de"/>
+              <rect x="524" y="104" width="42" height="10" rx="5" fill="#e0ece9"/>
+            </svg>
+            <span class="dur">31:12</span>
+          </div>
+          <div class="body">
+            <span class="chip">真实记录</span>
+            <h3>清晨六点的病房：跟拍泌尿科女医生查房全过程</h3>
+            <p>镜头跟随医生逐个病房探望，记录术前的安抚、术后的鼓励与护士站的交接细节。</p>
+            <div class="meta-row"><span>作者：沈听白</span><span>播放 58.7 万</span><span>点赞 2.7 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="6420" aria-pressed="false">♥ <span>6420</span></button>
+              <button class="act js-fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-tags="生活">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="医生下班后的家常晚餐与生活陪伴视频封面">
+              <rect width="640" height="360" fill="#fdf0e2"/>
+              <circle cx="520" cy="80" r="100" fill="#f6c98f" opacity=".5"/>
+              <rect x="80" y="200" width="220" height="20" rx="10" fill="#d9a970"/>
+              <rect x="110" y="150" width="60" height="50" rx="10" fill="#e9a13b"/>
+              <rect x="190" y="130" width="56" height="70" rx="10" fill="#c9753c"/>
+              <rect x="260" y="160" width="40" height="40" rx="8" fill="#8fb96b"/>
+              <path d="M400 300c0-64 30-104 64-104s64 40 64 104z" fill="#7a8c8a"/>
+              <circle cx="464" cy="164" r="40" fill="#ffd9c2"/>
+              <path d="M424 156c0-28 18-44 40-44s40 16 40 44" fill="#2b3f47"/>
+              <rect x="404" y="60" width="130" height="52" rx="12" fill="#fff" opacity=".9"/>
+              <rect x="420" y="78" width="60" height="8" rx="4" fill="#e9a13b"/>
+              <rect x="420" y="92" width="90" height="8" rx="4" fill="#e3d4c0"/>
+            </svg>
+            <span class="dur">14:36</span>
+          </div>
+          <div class="body">
+            <span class="chip">生活陪伴</span>
+            <h3>下班后的家：一位泌尿科女医生的晚餐与复盘</h3>
+            <p>工作之外的柔软一面，谈家人支持、情绪调节，也分享她的睡前放松清单。</p>
+            <div class="meta-row"><span>作者：李知夏</span><span>播放 43.5 万</span><span>点赞 2.2 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="5310" aria-pressed="false">♥ <span>5310</span></button>
+              <button class="act js-fav" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="rec-list" style="margin-top:20px">
+        <article class="rec-item">
+          <span class="num">05</span>
+          <div>
+            <h3>泌尿科女医生答网友问：体检报告上那些指标到底怎么看</h3>
+            <p>逐项拆解尿常规、肾功能与影像检查中常见的提示项，强调规范复查而非自行解读。</p>
+            <div class="meta-row"><span class="chip">科普干货</span><span>顾南</span><span>播放 39.9 万</span><span>更新于 2026-11-22</span></div>
+          </div>
+        </article>
+        <article class="rec-item">
+          <span class="num">06</span>
+          <div>
+            <h3>一次规范的泌尿科门诊，从进门到离开要做哪些事</h3>
+            <p>用流程图形容挂号、问诊、检查、取药四个阶段，减少首次就诊者的紧张感。</p>
+            <div class="meta-row"><span class="chip">实用攻略</span><span>周曼</span><span>播放 34.2 万</span><span>更新于 2026-11-18</span></div>
+          </div>
+        </article>
+        <article class="rec-item">
+          <span class="num">07</span>
+          <div>
+            <h3>陪伴患者走出检查室的那三分钟，比任何语言都重要</h3>
+            <p>护士与医生协作的细节记录，展现医疗场景里被忽略却温暖的时刻。</p>
+            <div class="meta-row"><span class="chip">真实记录</span><span>沈听白</span><span>播放 30.6 万</span><span>更新于 2026-11-12</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="block" id="topics" style="background:#eef6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Series</span>
+          <h2>专题企划 · 泌尿科女医生的多面叙事</h2>
+          <p>以专题方式持续运营<strong class="keyword">泌尿科女医生</strong>主题内容，从科普到访谈、从诊疗室到家庭，形成完整的品牌内容生态。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="state">更新中 · 已上线 12 集</span>
+          <h3>她说 · 女性医师访谈</h3>
+          <p>走进不同医院、不同年龄段的女性泌尿科医生，听她们讲述职业选择与真实故事。</p>
+          <ul>
+            <li>第 12 集：从实习医生到带教老师的十年</li>
+            <li>第 11 集：夜班之后的早晨</li>
+            <li>第 10 集：如何回应患者的紧张</li>
+          </ul>
+          <span class="more">进入专题 →</span>
+        </article>
+        <article class="topic">
+          <span class="state">更新中 · 已上线 8 集</span>
+          <h3>诊疗室实录 · 规范流程</h3>
+          <p>把诊疗流程讲清楚，让首次就诊的人不再手足无措，也让家属知道如何更好陪伴。</p>
+          <ul>
+            <li>第 8 集：挂号之后先做什么检查</li>
+            <li>第 7 集：隐私保护如何在流程中落地</li>
+            <li>第 6 集：复诊前需要准备哪些资料</li>
+          </ul>
+          <span class="more">进入专题 →</span>
+        </article>
+        <article class="topic">
+          <span class="state">已完结 · 共 6 集</span>
+          <h3>一杯水的科普课</h3>
+          <p>围绕饮水、排尿与日常习惯的轻科普系列，适合家庭一起观看的高品质内容。</p>
+          <ul>
+            <li>第 6 集：上班族的一天饮水节奏</li>
+            <li>第 5 集：老年人的夜间饮水提醒</li>
+            <li>第 4 集：运动后补水有讲究</li>
+          </ul>
+          <span class="more">进入专题 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="block" id="analysis">
+    <div class="wrap">
+      <div class="analysis">
+        <span class="kicker" style="font-size:12.5px;font-weight:800;color:var(--teal);letter-spacing:3px">Deep Dive</span>
+        <h2>关键词深度解析：为什么"泌尿科女医生"值得被认真讲述</h2>
+        <p>在医疗科普视频领域，<strong class="keyword">泌尿科女医生</strong>并不是一个简单的标签，而是一种兼具专业性、信任感与沟通温度的内容方向。本平台作为泌尿健康领域的品牌官方网站，围绕这个关键词建立了长期内容计划，希望用持续运营的原创正版内容，让普通家庭看得懂、也愿意看。下面从内容价值、观看场景与创作方法三个层面展开解析。</p>
+
+        <h3>一、关键词背后的真实需求：从"不敢问"到"看得懂"</h3>
+        <p>泌尿健康话题长期存在交流门槛。很多患者第一次面对泌尿科问题时会紧张，尤其当涉及隐私部位与生活细节时，表达往往含糊。女性医师在这一语境中承担了重要的沟通角色：她们更善于用平缓的语速、明确的步骤与尊重边界的提问方式，帮助患者把问题讲清楚。平台在策划《泌尿科女医生》系列时，始终坚持把"患者视角"放在前面——每一条视频都要回答一个真实问题，例如"反复发作到底该看哪个科""检查前能不能吃早饭""家属陪同需要注意什么"。这些问题来自门诊，也回到门诊，构成内容的可信基础。</p>
+        <p>同时，关键词也承载了职业形象的多元面向。女性医生既是专业技术的提供者，也是女儿、母亲、伴侣。平台在访谈与生活类视频中呈现她们的完整人生，而不是把她们塑造成单一的科普符号。这样的内容策略让<strong class="keyword">泌尿科女医生</strong>相关视频拥有更长的观看时长与更高的收藏率，也让品牌在社区中形成稳定口碑。</p>
+
+        <h3>二、内容结构：以规范为骨架，以温暖为肌理</h3>
+        <p>平台对每一部作品都执行双重标准。第一层是医学规范：所有涉及诊断、用药与检查的内容，均由具备资质的医师审核，片尾固定呈现信息来源与审核说明。第二层是表达规范：避免制造焦虑，不使用绝对化承诺，明确提示个体差异与就医必要性。我们在视频库里设置了"科普干货""人物访谈""真实记录""生活陪伴"四个方向，分别对应知识获取、情感共鸣、场景认知与日常陪伴四类观看动机。</p>
+        <p>以"诊疗室实录"专题为例，我们从挂号、候诊、问诊、检查、取药五个环节逐一拍摄，每个环节控制在三到五分钟，并使用字幕卡标注关键提醒。对于需要隐私保护的内容，镜头会避开患者面部与个人资料，出镜患者均签署授权。这样的流程看似繁琐，却正是企业级内容平台与随手拍摄的短视频之间的差异所在。品质与口碑，正是在这些细节里积累起来的。</p>
+
+        <h3>三、创作方法与社区互动：让专业内容持续生长</h3>
+        <p>在创作方法上，我们采用"门诊问题池—选题评审—脚本共创—拍摄复盘"的循环。编辑部每周整理评论区与投稿入口收到的提问，由医学顾问筛选出高频且适合公开讲解的问题，再邀请对应科室的女性医师参与脚本讨论。拍摄完成后，团队会邀请社区用户参与试看，收集对语速、字幕与示例的理解反馈，必要时补拍。这种共创机制让<strong class="keyword">泌尿科女医生</strong>系列内容始终贴近真实需求，也让创作者感受到被尊重与被需要。</p>
+        <p>互动层面，平台提供收藏、评论、投稿与分享等基础能力，并定期发起"健康提问投票""科普创意挑战"等社区活动。比赛与报名入口长期开放，优秀投稿有机会获得专业团队协助拍摄。我们相信，一个真正值得信赖的视频品牌官网，不只是内容的陈列柜，更是创作者与用户共同成长的地方。未来，平台将继续深耕泌尿健康垂直领域，坚持正版高清与用户至上，陪伴更多家庭建立科学、从容的健康观念。</p>
+        <div class="note">观看提示：本页视频内容仅用于健康科普与行业观察，不构成诊疗建议。如有身体不适，请及时前往正规医疗机构就诊。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section class="block" id="authors" style="background:#eef6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Creators</span>
+          <h2>创作者矩阵 · 泌尿科女医生与她的小伙伴</h2>
+          <p>平台签约的<strong class="keyword">泌尿科女医生</strong>与健康内容创作者，覆盖科普、访谈、纪实与生活多个方向。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#0d3b4f,#1f8f8a)">李</div>
+          <div>
+            <div class="name"><b>李知夏</b><span class="role">泌尿外科 主治医师</span></div>
+            <p>从医十一年，擅长把复杂的泌尿系统知识拆成生活语言。她的视频语速舒缓，习惯用门诊真实问题开场，被用户称为"最会讲人话的医生"。工作之外喜欢长跑与做饭，也常在镜头里分享自己的下班日常。</p>
+            <div class="stats-mini"><span>作品 <b>186</b></span><span>粉丝 <b>92.4万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="李知夏">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#e9a13b,#c9753c)">周</div>
+          <div>
+            <div class="name"><b>周曼</b><span class="role">健康科普主创</span></div>
+            <p>护理专业出身，做过五年病房护理，转型内容创作后专注健康科普与家庭沟通。她擅长用流程图与对照表讲清就医步骤，是平台"一杯水的科普课"系列的主要作者，作品节奏清晰、细节扎实。</p>
+            <div class="stats-mini"><span>作品 <b>142</b></span><span>粉丝 <b>66.8万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="周曼">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#3f6f8a,#63aed0)">顾</div>
+          <div>
+            <div class="name"><b>顾南</b><span class="role">医疗纪实导演</span></div>
+            <p>纪录片出身，擅长在医院环境里捕捉克制的情绪。他坚持拍摄前与出镜者充分沟通，镜头语言安静而不打扰，是"诊疗室实录"专题的导演，也负责平台多部企业级品牌短片的拍摄。</p>
+            <div class="stats-mini"><span>作品 <b>78</b></span><span>粉丝 <b>41.2万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="顾南">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#6f7f6a,#8fb96b)">沈</div>
+          <div>
+            <div class="name"><b>沈听白</b><span class="role">纪实摄影师</span></div>
+            <p>长期跟拍医疗与养老题材，习惯用第一视角记录普通人的康复过程。她的作品强调真实与尊重，出镜授权流程规范，曾参与平台多部口碑作品的拍摄，也是社区投稿入口的常驻评审。</p>
+            <div class="stats-mini"><span>作品 <b>95</b></span><span>粉丝 <b>38.6万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="沈听白">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#7a5f8c,#b48fc9)">苏</div>
+          <div>
+            <div class="name"><b>苏禾</b><span class="role">人物访谈主持</span></div>
+            <p>做过七年广播访谈，擅长在安静对话里问出细节。她主持的"她说"专题以女性医师的职业故事为主线，提问克制、倾听认真，让受访者愿意讲出工作之外的另一面，深受社区用户喜爱。</p>
+            <div class="stats-mini"><span>作品 <b>112</b></span><span>粉丝 <b>57.3万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="苏禾">查看作者档案 →</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(140deg,#2f7fa8,#36c2b0)">林</div>
+          <div>
+            <div class="name"><b>林一诺</b><span class="role">社区运营与投稿编辑</span></div>
+            <p>负责平台社区与投稿板块，每天整理用户提问并反馈给创作团队。她相信好的内容来自持续倾听，也负责策划投票、报名与创意挑战活动，是连接创作者与用户的那条稳定的线。</p>
+            <div class="stats-mini"><span>作品 <b>46</b></span><span>粉丝 <b>22.9万</b></span></div>
+            <a class="link js-author" href="#authors" data-author="林一诺">查看作者档案 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据榜单 -->
+  <section class="block" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Ranking</span>
+          <h2>数据榜单 · 社区热度与口碑实时记录</h2>
+          <p>基于站内播放、收藏与评论综合计算，呈现<strong class="keyword">泌尿科女医生</strong>相关内容的社区影响力。</p>
+        </div>
+      </div>
+      <div class="rank-wrap">
+        <div class="rank">
+          <h3><span></span>热度榜</h3>
+          <ol>
+            <li><i>1</i><b>泌尿科女医生的一天</b><em>128.6万</em></li>
+            <li><i>2</i><b>每天该喝多少水</b><em>96.4万</em></li>
+            <li><i>3</i><b>两位女医生的对谈</b><em>71.8万</em></li>
+            <li><i>4</i><b>清晨六点的病房</b><em>58.7万</em></li>
+            <li><i>5</i><b>术后第 7 天</b><em>52.3万</em></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3><span style="background:#36c2b0"></span>新人榜</h3>
+          <ol>
+            <li><i>1</i><b>林一诺</b><em>新增 4.2万</em></li>
+            <li><i>2</i><b>沈听白</b><em>新增 3.1万</em></li>
+            <li><i>3</i><b>周曼</b><em>新增 2.8万</em></li>
+            <li><i>4</i><b>顾南</b><em>新增 2.2万</em></li>
+            <li><i>5</i><b>苏禾</b><em>新增 1.9万</em></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3><span style="background:#3f6f8a"></span>口碑榜</h3>
+          <ol>
+            <li><i>1</i><b>诊疗室实录专题</b><em>9.6 分</em></li>
+            <li><i>2</i><b>一杯水的科普课</b><em>9.4 分</em></li>
+            <li><i>3</i><b>她说 · 访谈</b><em>9.3 分</em></li>
+            <li><i>4</i><b>下班后的家</b><em>9.1 分</em></li>
+            <li><i>5</i><b>体检报告怎么看</b><em>9.0 分</em></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="block" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Community</span>
+          <h2>用户评价 · 来自社区的真诚声音</h2>
+          <p>这些评价来自真实用户，记录他们观看<strong class="keyword">泌尿科女医生</strong>内容后的感受与改变。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#1f8f8a">阿</span><div><b>阿岚</b><span>2026-11-29 · 收藏了 8 个视频</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>陪妈妈一起看的，第一次觉得这种话题可以这么平静地讨论。医生的语速很舒服，我妈看完主动说要去复查。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#e9a13b">小</span><div><b>小满</b><span>2026-11-27 · 新用户</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>流程演示那一集真的救了我，第一次去医院完全不知道要准备什么，看完心里有底了。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#3f6f8a">木</span><div><b>木木</b><span>2026-11-25 · 投稿 3 次</span></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>内容很专业，字幕也清楚。唯一小建议是希望能增加一些老年观众的字幕字号选项。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#7a5f8c">林</span><div><b>林间风</b><span>2026-11-22 · 社区活跃用户</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>访谈那期我看了两遍。原来医生也会紧张、也会疲惫，这种真实感比讲多少知识点都打动人。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#6f7f6a">宁</span><div><b>宁静海</b><span>2026-11-20 · 已购会员</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>画质是真的好，高清正版看着舒服。希望能多更新一些术后的护理内容。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#c9753c">陆</span><div><b>陆鸣</b><span>2026-11-18 · 男性用户</span></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>作为家属看的，学到了陪诊时该怎么配合。医生在片子里说"别替患者回答"，这点很受用。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#2f7fa8">青</span><div><b>青禾</b><span>2026-11-15 · 护理从业者</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>同行视角看，隐私保护的镜头处理非常规范，值得推荐给身边的实习生。</p>
+        </div>
+        <div class="cmt">
+          <div class="who"><span class="mini" style="background:#1f8f8a">拾</span><div><b>拾光</b><span>2026-11-12 · 社区打卡 31 天</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>从一杯水那集开始追的，现在全家都在看。希望平台继续做下去，这种内容值得被更多人看到。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="block" style="background:#eef6f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap" style="display:grid;grid-template-columns:1.15fr .85fr;gap:44px" id="newsGrid">
+      <div>
+        <div class="sec-head" style="margin-bottom:20px">
+          <div>
+            <span class="kicker">Updates</span>
+            <h2>企业动态 · 官方发布</h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="tl">
+            <time>2026-12-01</time>
+            <h3>《泌尿科女医生·诊疗室实录》第 18—24 集上线</h3>
+            <p>本期新增 7 集，涵盖术前沟通、隐私保护与复诊准备三个主题，全部 4K 高清正版。</p>
+          </div>
+          <div class="tl">
+            <time>2026-11-24</time>
+            <h3>"她说"访谈企划第二季开放报名</h3>
+            <p>面向全国女性泌尿科医生开放报名通道，报名截止 12 月 20 日，入选者将获得专业拍摄支持。</p>
+          </div>
+          <div class="tl">
+            <time>2026-11-16</time>
+            <h3>社区创意挑战赛结果公布</h3>
+            <p>共收到 320 份投稿，12 位创作者获得年度合作机会，获奖作品已进入专题推荐位。</p>
+          </div>
+          <div class="tl">
+            <time>2026-11-05</time>
+            <h3>平台上线无障碍字幕字号设置</h3>
+            <p>用户可在播放页面调整字幕大小与对比度，进一步提升中老年用户的观看体验。</p>
+          </div>
+        </div>
+        <div class="share-row" style="margin-top:18px">
+          <button class="js-share">↗ 分享官网</button>
+          <button class="js-copy">⧉ 复制链接</button>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:20px">
+          <div>
+            <span class="kicker">Partners</span>
+            <h2>合作品牌 · 伙伴</h2>
+          </div>
+        </div>
+        <div class="partners" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="partner">安心健康<small>家庭健康服务</small></div>
+          <div class="partner">青岚医院<small>医疗内容共建</small></div>
+          <div class="partner">和邻社区<small>社区科普合作</small></div>
+          <div class="partner">拾光影像<small>拍摄技术支持</small></div>
+        </div>
+        <div class="cmt" style="margin-top:18px">
+          <div class="who"><span class="mini" style="background:#0d3b4f">合</span><div><b>合作与共创</b><span>企业级内容服务</span></div></div>
+          <p>面向医院、健康品牌与公益机构开放联合企划，提供脚本共创、拍摄制作与官方发布支持，欢迎联系平台商务团队。</p>
+          <div class="actions"><button class="btn btn-primary" id="contactBtn" style="padding:6px 16px;font-size:13px">联系我们</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 投稿 -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Help</span>
+          <h2>常见问题 · 观看与使用帮助</h2>
+          <p>关于<strong class="keyword">泌尿科女医生</strong>系列内容与平台使用的常见疑问，帮助你更快找到需要的信息。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>视频库的内容都是免费观看吗？</summary>
+          <p>平台大部分科普与访谈视频可免费观看，部分专题合集与高清下载提供会员权益。所有内容均为原创正版，不提供盗版资源。</p>
+        </details>
+        <details>
+          <summary>视频里的医学建议可以直接参考吗？</summary>
+          <p>内容仅用于健康科普与行业观察，不构成个体诊疗建议。每个人的身体状况不同，请以正规医疗机构的面诊结论为准。</p>
+        </details>
+        <details>
+          <summary>我想投稿自己的健康科普视频，怎么参与？</summary>
+          <p>点击页头"投稿"按钮填写表单即可。编辑团队会在 5 个工作日内回复，入选作品将获得拍摄建议与官方推荐位。</p>
+        </details>
+        <details>
+          <summary>专题企划会持续更新吗？</summary>
+          <p>会。"她说"与"诊疗室实录"均为更新中专题，平均每月新增 2—4 集，首页公告条会同步最新上线信息。</p>
+        </details>
+        <details>
+          <summary>如何联系平台商务合作？</summary>
+          <p>可通过本页"联系我们"按钮提交合作需求，注明机构名称与内容方向，商务团队会与你沟通具体方案。</p>
+        </details>
+        <details>
+          <summary>观看时可以调整字幕吗？</summary>
+          <p>可以。播放页面支持字幕字号与背景对比度调整，适合中老年用户与视力不佳的观众使用。</p>
+        </details>
+      </div>
+
+      <div class="submit-band" style="margin-top:42px">
+        <div>
+          <h2>把你的故事拍成一部好视频</h2>
+          <p>无论你是医生、患者家属还是健康内容创作者，都欢迎向康泌视频官方平台投稿。我们提供专业拍摄支持、合规审核与社区推荐，让真实的内容被更多人看见。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-mint" id="submitBtn2">提交投稿</button>
+          <button class="btn" style="border:1.5px solid #cfeee9;color:#eaf7f5" id="voteBtn">参与投票</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>康泌视频 · KANGMI VIDEO</b>
+        <p>专注泌尿健康与女性医师叙事的视频品牌官方网站。坚持原创正版、高品质内容与持续运营，为家庭用户提供值得信赖的健康科普与真实故事。</p>
+        <p style="margin-top:12px;color:#6f9598;font-size:12.4px">商务合作：biz@kangmi.example　投稿：creator@kangmi.example</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">精选内容</a></li>
+          <li><a href="#videos">视频库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#analysis">科普解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与作者</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#rank">数据榜单</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#faq">投稿与报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#faq">企业动态</a></li>
+          <li><a href="#faq">社会责任</a></li>
+          <li><a href="#faq">联系与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 康泌视频官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容审核 · 隐私保护 · 正版声明</span>
+      <span>备案号：京ICP备2026000000号-1</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M6 11l6-6 6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索反馈 + 筛选 */
+  var input = document.getElementById('searchInput');
+  var feedback = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .vcard'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .tag-pill'));
+
+  function norm(s){ return (s||'').replace(/\s+/g,'').toLowerCase(); }
+  function filterVideos(kw, activeFilter){
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = norm(card.textContent);
+      var tags = card.getAttribute('data-tags') || '';
+      var okFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okKw = !kw || text.indexOf(norm(kw)) > -1;
+      var hide = !(okFilter && okKw);
+      card.style.display = hide ? 'none' : '';
+      if(!hide) shown++;
+    });
+    return shown;
+  }
+
+  var currentFilter = 'all';
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      var n = filterVideos(input.value.trim(), currentFilter);
+      if(input.value.trim()){
+        feedback.style.display = 'block';
+        feedback.textContent = '筛选「' + btn.textContent + '」：找到 ' + n + ' 条相关视频内容';
+      } else {
+        feedback.style.display = 'none';
+      }
+    });
+  });
+
+  var searchTimer;
+  input.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    var kw = input.value.trim();
+    searchTimer = setTimeout(function(){
+      var n = filterVideos(kw, currentFilter);
+      if(kw){
+        feedback.style.display = 'block';
+        feedback.textContent = n > 0 ? ('为你找到 ' + n + ' 条与「' + kw + '」相关的视频内容') : ('暂未找到与「' + kw + '」匹配的视频，可试试"医生""科普""访谈"');
+      } else {
+        feedback.style.display = 'none';
+        filterVideos('', currentFilter);
+      }
+    }, 220);
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    if(like){
+      var liked = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(like.getAttribute('data-count') || '0', 10);
+      var span = like.querySelector('span');
+      if(span){
+        var val = base + (liked ? 1 : 0);
+        span.textContent = val >= 10000 ? (val/10000).toFixed(1) + '万' : val;
+      }
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.js-fav');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var text = document.title;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('内容标题已复制，可粘贴分享'); }, function(){ toast('复制失败，请手动选择文本'); });
+    } else {
+      toast('当前环境不支持自动复制，请手动选择文本');
+    }
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.closest('.js-copy')) copyLink();
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  function openModal(html){
+    box.innerHTML = '<button class="close" id="modalClose" aria-label="关闭弹窗">×</button>' + html;
+    mask.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    mask.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('click', function(e){
+    if(e.target.id === 'modalClose') closeModal();
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 分享 */
+  document.addEventListener('click', function(e){
+    if(e.target.closest('.js-share')){
+      openModal('<h3 id="modalTitle">分享给家人朋友</h3><p>把这条泌尿健康科普内容转给需要的人，让科学信息多走一步。</p><div class="share-row"><button data-toast="已生成微信分享卡片">微信</button><button data-toast="已生成微博分享文案">微博</button><button data-toast="已复制 QQ 分享内容">QQ</button><button data-toast="已生成朋友圈图文">朋友圈</button></div>');
+    }
+  });
+  box.addEventListener('click', function(e){
+    var t = e.target.getAttribute && e.target.getAttribute('data-toast');
+    if(t){ toast(t); closeModal(); }
+  });
+
+  /* 作者弹窗 */
+  var authorInfo = {
+    '李知夏': {role:'泌尿外科 主治医师', works:'186', fans:'92.4万', desc:'从医十一年，擅长把复杂的泌尿系统知识拆成生活语言。她的视频语速舒缓，习惯用门诊真实问题开场，被用户称为"最会讲人话的医生"。工作之外喜欢长跑与做饭，也常在镜头里分享自己的下班日常。'},
+    '周曼': {role:'健康科普主创', works:'142', fans:'66.8万', desc:'护理专业出身，做过五年病房护理，转型内容创作后专注健康科普与家庭沟通。她擅长用流程图与对照表讲清就医步骤，是平台"一杯水的科普课"系列的主要作者。'},
+    '顾南': {role:'医疗纪实导演', works:'78', fans:'41.2万', desc:'纪录片出身，擅长在医院环境里捕捉克制的情绪。他坚持拍摄前与出镜者充分沟通，镜头语言安静而不打扰，是"诊疗室实录"专题的导演。'},
+    '沈听白': {role:'纪实摄影师', works:'95', fans:'38.6万', desc:'长期跟拍医疗与养老题材，习惯用第一视角记录普通人的康复过程。她的作品强调真实与尊重，出镜授权流程规范，是社区投稿入口的常驻评审。'},
+    '苏禾': {role:'人物访谈主持', works:'112', fans:'57.3万', desc:'做过七年广播访谈，擅长在安静对话里问出细节。她主持的"她说"专题以女性医师的职业故事为主线，提问克制、倾听认真。'},
+    '林一诺': {role:'社区运营与投稿编辑', works:'46', fans:'22.9万', desc:'负责平台社区与投稿板块，每天整理用户提问并反馈给创作团队。她相信好的内容来自持续倾听，也负责策划投票、报名与创意挑战活动。'}
+  };
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('.js-author');
+    if(a){
+      e.preventDefault();
+      var name = a.getAttribute('data-author');
+      var info = authorInfo[name];
+      if(!info) return;
+      openModal('<div class="author-modal-head"><div class="avatar" style="background:linear-gradient(140deg,#0d3b4f,#1f8f8a);width:56px;height:56px;font-size:20px">' + name.charAt(0) + '</div><div><h3 id="modalTitle" style="margin:0">' + name + '</h3><p style="margin:2px 0 0;font-size:13px">' + info.role + '</p></div></div><p>' + info.desc + '</p><div class="meta-row"><span class="chip">作品 ' + info.works + '</span><span class="chip">粉丝 ' + info.fans + '</span><span class="chip">官方认证创作者</span></div>');
+    }
+  });
+
+  /* 投稿/联系/投票 */
+  function submitModal(title, hint){
+    openModal('<h3 id="modalTitle">' + title + '</h3><p>' + hint + '</p><label>你的称呼</label><input id="fName" type="text" placeholder="请输入昵称或机构名称"><label>联系方式</label><input id="fContact" type="text" placeholder="邮箱或手机号"><label>内容说明</label><textarea id="fMsg" rows="4" placeholder="简单描述你的内容方向或合作需求"></textarea><div class="modal-actions"><button class="btn btn-ghost" id="modalCancel">取消</button><button class="btn btn-primary" id="modalSend">提交</button></div>');
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.id === 'submitBtn' || e.target.id === 'submitBtn2'){
+      submitModal('官方投稿入口', '欢迎向康泌视频投稿原创科普或纪实内容，编辑团队将在 5 个工作日内回复。');
+    }
+    if(e.target.id === 'contactBtn'){
+      submitModal('联系我们', '请留下机构名称与内容方向，商务团队会尽快与你沟通合作方案。');
+    }
+    if(e.target.id === 'voteBtn'){
+      openModal('<h3 id="modalTitle">社区投票 · 下期选题由你决定</h3><p>选出你最想在"泌尿科女医生"系列中看到的内容方向，投票结果将在下期更新公告中公布。</p><div class="share-row" style="flex-direction:column;align-items:flex-start;gap:9px"><button data-toast="已投票：就诊流程详解">① 就诊流程详解</button><button data-toast="已投票：术后居家护理">② 术后居家护理</button><button data-toast="已投票：女性医师访谈">③ 女性医师访谈</button><button data-toast="已投票：日常饮水习惯">④ 日常饮水习惯</button></div>');
+    }
+    if(e.target.id === 'modalCancel') closeModal();
+    if(e.target.id === 'modalSend'){
+      var n = document.getElementById('fName');
+      var c = document.getElementById('fContact');
+      if(!n.value.trim() || !c.value.trim()){
+        toast('请先填写称呼与联系方式');
+        return;
+      }
+      closeModal();
+      toast('已提交，感谢你的信任与参与');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 数字滚动 */
+  var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    done = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = performance.now();
+      var dur = 1200;
+      function tick(now){
+        var p = Math.min(1, (now - start) / dur);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('zh-CN');
+        if(p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }
+  var heroObs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting) runCounters(); });
+  }, {threshold:.3});
+  var statsEl = document.querySelector('.stats');
+  if(statsEl && 'IntersectionObserver' in window){ heroObs.observe(statsEl); } else { runCounters(); }
+})();
+</script>
+</body>
+  </html>
